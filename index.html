@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SocialBoost Pro — Creator Studio Suite</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+:root {
+  --bg: #070b14;
+  --card: #0f1626;
+  --border: #1f2b47;
+  --text: #e8eefc;
+  --muted: #93a4c4;
+  --accent: #6366f1;
+  --cyan: #22d3ee;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top right, #111b36, var(--bg) 60%);
+  color: var(--text);
+  line-height: 1.65;
+}
+.wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text); }
+.brand img { width: 48px; height: 48px; border-radius: 12px; }
+.brand h1 { margin: 0; font-size: 1.35rem; letter-spacing: 0.3px; }
+.brand span { display: block; font-size: 0.85rem; color: var(--cyan); }
+nav { display: flex; gap: 18px; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+nav a:hover, nav a.active { color: var(--cyan); }
+.hero {
+  margin-top: 32px; padding: 32px; background: var(--card);
+  border: 1px solid var(--border); border-top: 3px solid var(--cyan);
+  border-radius: 16px;
+}
+.hero h2 { margin: 0 0 12px; font-size: 2rem; line-height: 1.25; }
+.hero p { color: var(--muted); font-size: 1.05rem; margin: 0; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px; margin-top: 24px;
+}
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 20px;
+}
+.card h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--cyan); }
+.card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+.doc {
+  margin-top: 28px; padding: 30px; background: var(--card);
+  border: 1px solid var(--border); border-radius: 16px;
+}
+.doc h2 { margin-top: 0; font-size: 1.75rem; }
+.doc h3 { margin-top: 24px; color: var(--cyan); font-size: 1.1rem; }
+.doc p, .doc li { color: #cbd6ee; }
+.doc a { color: var(--cyan); }
+footer {
+  margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  color: var(--muted); font-size: 0.9rem;
+}
+footer a { color: var(--cyan); text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="SocialBoost Pro Logo" />
+        <div>
+          <h1>SocialBoost Pro</h1>
+          <span>Windows Creator Studio Suite</span>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>All-in-One Desktop Publishing for YouTube &amp; Facebook Creators</h2>
+      <p>
+        SocialBoost Pro is a local Windows desktop application designed to help content creators organize,
+        schedule, and publish videos, Shorts, Reels, and photo posts across their own authorized YouTube
+        channels and Facebook Pages—with built-in AI content disclosure labeling, custom thumbnails, and
+        performance dashboards.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>YouTube AutoPilot &amp; AI Label</h3>
+        <p>Upload and schedule YouTube Shorts and long-form videos directly via YouTube Data API v3, including official Altered or Synthetic Content (<code>containsSyntheticMedia</code>) disclosure.</p>
+      </div>
+      <div class="card">
+        <h3>Multi-Channel Dashboard</h3>
+        <p>Connect multiple authorized YouTube channels and Facebook Pages to view unified views, subscribers, followers, and scheduled post counts in one desktop workspace.</p>
+      </div>
+      <div class="card">
+        <h3>Local-First Privacy</h3>
+        <p>All OAuth tokens and publishing queues are encrypted locally on the user's Windows PC using Windows DPAPI. SocialBoost Pro does not operate external user-data servers.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>&copy; 2026 SocialBoost Pro. All rights reserved.</div>
+      <div>
+        <a href="privacy.html">Privacy Policy</a> &nbsp;&bull;&nbsp;
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

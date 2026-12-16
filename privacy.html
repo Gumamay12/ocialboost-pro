@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SocialBoost Pro</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+:root {
+  --bg: #070b14;
+  --card: #0f1626;
+  --border: #1f2b47;
+  --text: #e8eefc;
+  --muted: #93a4c4;
+  --accent: #6366f1;
+  --cyan: #22d3ee;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top right, #111b36, var(--bg) 60%);
+  color: var(--text);
+  line-height: 1.65;
+}
+.wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text); }
+.brand img { width: 48px; height: 48px; border-radius: 12px; }
+.brand h1 { margin: 0; font-size: 1.35rem; letter-spacing: 0.3px; }
+.brand span { display: block; font-size: 0.85rem; color: var(--cyan); }
+nav { display: flex; gap: 18px; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+nav a:hover, nav a.active { color: var(--cyan); }
+.hero {
+  margin-top: 32px; padding: 32px; background: var(--card);
+  border: 1px solid var(--border); border-top: 3px solid var(--cyan);
+  border-radius: 16px;
+}
+.hero h2 { margin: 0 0 12px; font-size: 2rem; line-height: 1.25; }
+.hero p { color: var(--muted); font-size: 1.05rem; margin: 0; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px; margin-top: 24px;
+}
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 20px;
+}
+.card h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--cyan); }
+.card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+.doc {
+  margin-top: 28px; padding: 30px; background: var(--card);
+  border: 1px solid var(--border); border-radius: 16px;
+}
+.doc h2 { margin-top: 0; font-size: 1.75rem; }
+.doc h3 { margin-top: 24px; color: var(--cyan); font-size: 1.1rem; }
+.doc p, .doc li { color: #cbd6ee; }
+.doc a { color: var(--cyan); }
+footer {
+  margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  color: var(--muted); font-size: 0.9rem;
+}
+footer a { color: var(--cyan); text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="SocialBoost Pro Logo" />
+        <div>
+          <h1>SocialBoost Pro</h1>
+          <span>Windows Creator Studio Suite</span>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </header>
+
+    <main class="doc">
+      <h2>Privacy Policy</h2>
+      <p><strong>Effective Date:</strong> December 16, 2026</p>
+      <p>
+        SocialBoost Pro ("the Application") is a local Windows desktop software tool that enables content creators
+        to upload, schedule, and manage videos and posts on their own authorized YouTube channels and Facebook Pages.
+        This Privacy Policy explains how the Application accesses, uses, stores, and protects your data.
+      </p>
+
+      <h3>1. Data We Access</h3>
+      <p>When you sign in with Google (YouTube) or Facebook, the Application requests only the permissions required for its features:</p>
+      <ul>
+        <li><strong>YouTube Data API v3</strong> (<code>youtube.upload</code>, <code>youtube.force-ssl</code>, <code>youtube.readonly</code>): Used solely to read your connected channel name/statistics, upload and schedule your videos/Shorts, set altered/synthetic AI content labels, upload custom thumbnails, and post optional first-comment CTAs that you explicitly initiate.</li>
+        <li><strong>Facebook Graph API</strong>: Used solely to publish and schedule posts, Reels, and photos to Pages you manage and display Page analytics.</li>
+      </ul>
+
+      <h3>2. Local-Only Storage &amp; Security</h3>
+      <p>
+        SocialBoost Pro runs entirely on your local Windows computer. OAuth access tokens and refresh tokens are encrypted
+        locally using the Windows Data Protection API (DPAPI) and stored only on your device. We do <strong>not</strong>
+        collect, transmit, store, sell, or share your Google or Facebook credentials or user data on any external third-party server.
+      </p>
+
+      <h3>3. Google API Services User Data Policy (Limited Use)</h3>
+      <p>
+        SocialBoost Pro's use and transfer to any other app of information received from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">
+          Google API Services User Data Policy</a>, including the Limited Use requirements.
+      </p>
+
+      <h3>4. Data Deletion &amp; Revoking Access</h3>
+      <p>You remain in full control of your connected accounts at all times:</p>
+      <ul>
+        <li>You can delete any connected YouTube channel or Facebook Page inside SocialBoost Pro at any time, which immediately removes the locally stored token from your PC.</li>
+        <li>You can also revoke SocialBoost Pro's access to your Google account at any time via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Security Permissions</a>.</li>
+      </ul>
+
+      <h3>5. Contact</h3>
+      <p>If you have questions about this Privacy Policy, please contact the developer via the support email listed on the Google OAuth consent screen.</p>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 SocialBoost Pro</div>
+      <div><a href="index.html">Home</a> &nbsp;&bull;&nbsp; <a href="terms.html">Terms of Service</a></div>
+    </footer>
+  </div>
+</body>
+</html>
